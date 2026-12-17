@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi there 👋, I'm Muhammad Khizar Sheikh</h1>
+<h1 align="center">Hi there 👋, I'm Khizar</h1>
 
 <h3 align="center">
 Software Engineer | Full Stack Developer | Embedded Systems & IoT
@@ -51,12 +51,12 @@ Software Engineering.
 
 ### Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgresql,firebase" />
 </p>
 
 ### Embedded Systems & IoT
 <p>
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
+  <img src="https://skillicons.dev/icons?i=arduino" />
 </p>
 
 - ESP32 / ESP32-S3
