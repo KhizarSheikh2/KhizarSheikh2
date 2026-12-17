@@ -36,7 +36,7 @@ Software Engineering.
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,c,cpp" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts" />
 </p>
 
 ### Frontend Development
@@ -53,18 +53,6 @@ Software Engineering.
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb,postgresql,firebase" />
 </p>
-
-### Embedded Systems & IoT
-<p>
-  <img src="https://skillicons.dev/icons?i=arduino" />
-</p>
-
-- ESP32 / ESP32-S3
-- Embedded C/C++
-- FreeRTOS
-- MQTT & AWS IoT
-- Sensors and Hardware Integration
-- Wi-Fi, Ethernet & Serial Communication
 
 ### Cloud, DevOps & Tools
 <p>
